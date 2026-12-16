@@ -656,10 +656,21 @@
           <span class="pulse-dot"></span>
           <span>總裁示：結算洗出量止穩，惟美股信用未解、台積電 4 燈未齊，不追高、防高股息景氣陷阱</span>
         </div>
+        <a class="pdf-link-btn" href="./podcast.mp3" target="_blank" rel="noopener" onclick="const p=document.getElementById('pod-bar'); if(p){p.style.display=p.style.display==='none'?'flex':'none'; const a=document.getElementById('pod-audio'); if(p.style.display==='flex') a.play(); return false;}">
+          <span>🎧 收聽白話 Podcast (17:21)</span>
+        </a>
         <a class="pdf-link-btn" href="./台美大V轉與高股息開獎三頁戰情版_20261216.pdf" target="_blank" rel="noopener">
           <span>📄 開啟三頁戰情 PDF</span>
         </a>
       </div>
+    </div>
+
+    <div id="pod-bar" style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; background:rgba(245,158,11,0.1); border:1px solid rgba(245,158,11,0.4); border-radius:8px; padding:6px 12px;">
+      <span style="font-size:12px; font-weight:800; color:var(--amber-lt);">🎧 每日語音 Podcast｜兩千點大V轉的真面目：輝達賒帳警訊、台積電四盞燈與高股息開獎大翻車</span>
+      <audio id="pod-audio" controls preload="metadata" style="height:30px; flex:1; min-width:240px; max-width:520px;">
+        <source src="./podcast.mp3" type="audio/mpeg">
+        <source src="./每日投資科技筆記_2026-12-16_兩千點大V轉與高股息開獎白話全解析.mp3" type="audio/mpeg">
+      </audio>
     </div>
 
     <div class="kpi-strip">
